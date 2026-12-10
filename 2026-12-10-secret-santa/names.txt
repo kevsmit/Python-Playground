@@ -1,0 +1,8 @@
+# one name per line
+# "Name: Other" means those two won't draw each other (couples etc)
+Kevin: Sarah
+Sarah
+Mike: Jen
+Jen
+Tom
+Lisa
