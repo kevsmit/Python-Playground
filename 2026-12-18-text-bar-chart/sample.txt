@@ -1,0 +1,6 @@
+# fruit sold this week
+apples, 12
+bananas, 30
+cherries, 7
+grapes, 18
+kiwi, 3
